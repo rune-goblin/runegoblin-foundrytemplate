@@ -10,6 +10,8 @@ generated from the template starts its own history.
 ## [Unreleased]
 
 ### Changed
+- `foundry-test` is 0.14.0. A test run says when a newer release is out, and `npx foundry-test upgrade`
+  installs it.
 - The e2e harness is the `foundry-test` package (`rune-goblin/foundry-test`). `playwright.config.ts`
   calls its `defineFoundryConfig()`, defaulting `TEST_WORLD` to `pf2e-test` and `TEST_SYSTEM` to
   `pf2e`; specs import `test` / `expect` from it. The copied harness (`scripts/setup-test-env.ts`,
